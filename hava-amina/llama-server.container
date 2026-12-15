@@ -60,7 +60,7 @@ Volume=/var/mnt/storage/llama-models:/llama-cpp:z
 # hand (POST /models/unload) or the container restarts.
 # No quotes here: quadlet/systemd eats double quotes in Exec= and word-splits
 # expanded variables, so anything with spaces or JSON goes in the INI file.
-Exec=--models-preset /llama-cpp/llama-server-config.ini --port 8001 --tools all --models-max 1
+Exec=--models-preset /llama-cpp/llama-server-config.ini --port 8001 --models-max 1
 # The whole iGPU: render + control nodes and the ROCm compute node. The strix
 # compose file passed the same two paths.
 AddDevice=/dev/dri

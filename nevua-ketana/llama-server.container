@@ -56,7 +56,7 @@ Volume=/var/mnt/storage/llama-models:/llama-cpp:z
 # model means unloading the first one first.
 # No quotes here: quadlet/systemd eats double quotes in Exec= and word-splits
 # expanded variables, so anything with spaces or JSON goes in the INI file.
-Exec=--models-preset /llama-cpp/llama-server-config.ini --port 8001 --tools all --models-max 1
+Exec=--models-preset /llama-cpp/llama-server-config.ini --port 8001 --models-max 1
 AddDevice=nvidia.com/gpu=all
 # Liveness only, and deliberately not fatal (no HealthOnFailure): /health is
 # answered by the router process and returns 200 even when no model is loaded,
